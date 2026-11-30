@@ -17,15 +17,15 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 
 ---
 
-### 🔷 track record
-
-- Previously worked on **Agent Orchestrator**.
----
-
 ### 🔷 current work
 
 - **AI Engineer at [ArmorIQ.ai](https://armorclaw.com)** working on security and governance infrastructure for AI agents.
 
+---
+
+### 🔷 track record
+
+- Previously worked on **Agent Orchestrator**.
 ---
 
 ### 🔷 open source
