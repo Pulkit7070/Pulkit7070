@@ -37,7 +37,9 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 
 ### 🏆 wins
 
-- 9 hackathon wins, including **Monad Blitz** with [AgmonVerse](https://github.com/Pulkit7070/agmonverse), an AMM optimizer that reduces loss-versus-rebalancing.
+- **10 hackathon wins.**
+- **GrowthX** · $5,600, my largest hackathon prize.
+- **Monad Blitz** · $700 with [AgmonVerse](https://github.com/Pulkit7070/agmonverse).
 
 ---
 
