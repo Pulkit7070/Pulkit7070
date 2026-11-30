@@ -19,7 +19,7 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 
 ### 🔷 track record
 
-- **AI Engineer at [ArmorIQ.ai](https://armorclaw.com)** working on security and governance infrastructure for AI agents.
+- Previously worked on **Agent Orchestrator**.
 - Built [Opsuna](https://github.com/Pulkit7070/Opsuna), a generative UI engine that turns natural language into React components.
 - Built [HaloAI](https://github.com/Pulkit7070/HaloAI) with Team Kaizen. It’s a desktop assistant with a Stellar wallet.
 - Built [Blink AI](https://github.com/Pulkit7070/blink-ai), an AI workspace assistant.
@@ -28,7 +28,7 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 
 ### 🔷 current work
 
-- **Agent Orchestrator** at ArmorIQ.
+- **AI Engineer at [ArmorIQ.ai](https://armorclaw.com)** working on security and governance infrastructure for AI agents.
 
 ---
 
