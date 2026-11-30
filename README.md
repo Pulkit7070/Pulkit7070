@@ -2,9 +2,7 @@
 
 # Pulkit Saraf
 
-**Full-Stack Developer · AI/ML Engineer · Blockchain Builder**
-
-Building AI systems, developer tools, and products that ship fast and solve real problems.
+I’m a full-stack engineer building AI infrastructure and developer tools.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pulkit-saraf-893213290)
 [![X](https://img.shields.io/badge/@PsudoKit-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/psudokit)
@@ -19,51 +17,50 @@ Building AI systems, developer tools, and products that ship fast and solve real
 
 ---
 
-### 🔷 goto stack
-
-`TypeScript` `JavaScript` `Python` `Java` `Rust` `Solidity` `SQL`
-`React` `Next.js` `Tailwind CSS` `Framer Motion`
-`Node.js` `Express` `Spring Boot`
-`LangChain` `RAG` `TensorFlow` `Scikit-learn` `Agent Systems`
-`Solidity` `Hardhat` `Ethers.js` `Stellar/Soroban` `Anchor (Solana)`
-`PostgreSQL` `MongoDB` `Redis` `Docker` `Turborepo` `Vercel`
-
----
-
 ### 🔷 track record
-Currently **AI Engineer @ [ArmorIQ.ai](https://armorclaw.com)**  cybersecurity & AI governance infrastructure.
+
+- **AI Engineer at [ArmorIQ.ai](https://armorclaw.com)** working on security and governance infrastructure for AI agents.
+- Built [Opsuna](https://github.com/Pulkit7070/Opsuna), a generative UI engine that turns natural language into React components.
+- Built [HaloAI](https://github.com/Pulkit7070/HaloAI) with Team Kaizen. It’s a desktop assistant with a Stellar wallet.
+- Built [Blink AI](https://github.com/Pulkit7070/blink-ai), an AI workspace assistant.
 
 ---
 
 ### 🔷 current work
 
-- **[Opsuna](https://github.com/Pulkit7070/opsuna)** - Generative UI engine. Natural language → production-ready React components. Solo-built.
-- **[HaloAI](https://github.com/Pulkit7070/haloai)** - AI desktop assistant with blockchain-native wallet integration. Electron, Rust, Stellar/Soroban. Built with Team Kaizen.
-- **[agmonverse](https://github.com/Pulkit7070/agmonverse)** - AI-powered AMM optimizer that defends against LVR attacks on Monad. *Monad Blitz Hackathon Winner 🏆*
-- **[multigravity-pro](https://github.com/Pulkit7070/multigravity-pro)** - Run unlimited Antigravity IDE profiles simultaneously. Fixed critical Windows bugs, added status/link/export/import. `npm i -g multigravity-pro`
-- **[get-cooked](https://github.com/Pulkit7070/get-cooked)** - Monitor AI agent usage across Claude Code, Cursor & Copilot. Alerts before rate limits, generates handoff files. `npm i -g get-cooked`
-- **[NFT Marketplace](https://github.com/Pulkit7070/nft-marketplace)** - Decentralized marketplace for AI-generated space-themed NFTs. Solidity, IPFS, Ethers.js.
+- **Agent Orchestrator** at ArmorIQ.
 
 ---
 
 ### 🔷 open source
 
-19+ PRs across [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger), [openfga/openfga](https://github.com/openfga/openfga), and [meshery/meshery](https://github.com/meshery/meshery) — gRPC handlers, storage layers, UI accessibility, and CLI fixes.
+- Opened 19+ PRs across [Jaeger](https://github.com/jaegertracing/jaeger), [OpenFGA](https://github.com/openfga/openfga), and [Meshery](https://github.com/meshery/meshery), covering gRPC handlers, storage, UI accessibility, and CLI fixes.
+- Contributed Windows fixes and profile management commands to [multigravity-pro](https://github.com/Pulkit7070/multigravity-pro), which runs multiple Antigravity IDE profiles at once.
 
 ---
 
-### 🔷 building from zero
+### 🏆 wins
 
-I build from zero. Whether it's a generative UI engine, an AI agent that trades on-chain, a CLI tool devs actually install, or a hackathon project shipped in 36 hours  I work across the entire stack. Frontend to smart contracts to ML models to deployment. I care less about stack debates and more about shipping things people actually use.
+- 9 hackathon wins, including **Monad Blitz** with [AgmonVerse](https://github.com/Pulkit7070/agmonverse), an AMM optimizer that reduces loss-versus-rebalancing.
 
 ---
 
 ### 🔷 currently exploring
 
-- **AI agent systems** - building autonomous agents that interact with real-world systems, not just chatbots
-- **Rust** - systems-level tooling, CLI performance, blockchain runtimes
-- **MCP architecture** - model context protocol servers, tool orchestration, agentic workflows
+- **AI agent systems** that interact with external tools and services
+- **Rust** for systems tooling, CLI performance, and blockchain runtimes
+- **MCP** servers and tool orchestration
 
+---
+
+### 🔷 tech stack
+
+`TypeScript` `JavaScript` `Python` `Java` `Rust` `Solidity` `SQL`
+`React` `Next.js` `Tailwind CSS` `Framer Motion`
+`Node.js` `Express` `Spring Boot`
+`LangChain` `RAG` `TensorFlow` `Scikit-learn` `Agent Systems`
+`Hardhat` `Ethers.js` `Stellar/Soroban` `Anchor (Solana)`
+`PostgreSQL` `MongoDB` `Redis` `Docker` `Turborepo` `Vercel`
 
 ---
 
@@ -100,8 +97,6 @@ I build from zero. Whether it's a generative UI engine, an AI agent that trades 
 ### 💼 work with me
 
 I'm open to **freelance projects, sponsorships, and full-time roles** in AI/ML, full-stack, or blockchain engineering.
-
-If you're building something ambitious  I ship fast, I've won hackathons against 500+ teams, and I care about craft.
 
 <div align="center">
 
