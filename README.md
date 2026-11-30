@@ -20,10 +20,6 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 ### 🔷 track record
 
 - Previously worked on **Agent Orchestrator**.
-- Built [Opsuna](https://github.com/Pulkit7070/Opsuna), a generative UI engine that turns natural language into React components.
-- Built [HaloAI](https://github.com/Pulkit7070/HaloAI) with Team Kaizen. It’s a desktop assistant with a Stellar wallet.
-- Built [Blink AI](https://github.com/Pulkit7070/blink-ai), an AI workspace assistant.
-
 ---
 
 ### 🔷 current work
@@ -42,6 +38,29 @@ I’m a full-stack engineer building AI infrastructure and developer tools.
 ### 🏆 wins
 
 - 9 hackathon wins, including **Monad Blitz** with [AgmonVerse](https://github.com/Pulkit7070/agmonverse), an AMM optimizer that reduces loss-versus-rebalancing.
+
+---
+
+### 🔷 projects
+
+- **TakeOne** uses Gnani speech technology for Indian languages.
+- **[ApniBoli](https://github.com/Pulkit7070/apniboli)** is a voice-first maternal outreach prototype.
+- **[Blink AI](https://github.com/Pulkit7070/blink-ai)** is an AI workspace assistant.
+- **[IntentBench dashboard](https://github.com/Pulkit7070/intentbench-dashboard)** lets you explore whether coding agents stick to the work users ask for.
+- **[mymini](https://github.com/Pulkit7070/mymini)** is a chat agent that searches the web and rechecks its earlier answers.
+- **[Opsuna](https://github.com/Pulkit7070/Opsuna)** turns natural-language prompts into React components. I built it solo.
+- **[HaloAI](https://github.com/Pulkit7070/HaloAI)** is a desktop assistant with a Stellar/Soroban wallet, built with Team Kaizen using Electron and Rust.
+- **[AgmonVerse](https://github.com/Pulkit7070/agmonverse)** uses evolutionary strategies to optimize AMMs on Monad.
+- **[multigravity-pro](https://github.com/Pulkit7070/multigravity-pro)** runs multiple Antigravity IDE profiles simultaneously. Install with `npm i -g multigravity-pro`.
+- **get-cooked** tracks usage across Claude Code, Cursor, and Copilot, warns about rate limits, and generates handoff files.
+- **NFT Marketplace** is a marketplace for AI-generated, space-themed NFTs built with Solidity, IPFS, and Ethers.js.
+- **[FerroKey](https://github.com/Pulkit7070/ferrokey)** is an embedded key-value store in Rust with a B-tree index, write-ahead logging, and crash recovery.
+- **[FlipFile](https://github.com/Pulkit7070/flipfile)** converts files while preserving document layout.
+- **[DreamSpace](https://github.com/Pulkit7070/dream-space)** is an AI interior-design tool for Indian homes.
+- **[Inside MacBook](https://github.com/Pulkit7070/inside-macbook)** is an interactive 3D MacBook Pro teardown.
+- **[IncidentRoom](https://github.com/Pulkit7070/buff-llm)** is an SRE incident simulator built for the Meta OpenEnv hackathon.
+
+[Browse all public repositories](https://github.com/Pulkit7070?tab=repositories)
 
 ---
 
